@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Feuille de styles principale -->
+    <link
+      rel="stylesheet"
+      href="{{url_for('static', filename='css/style.css')}}"
+    />
+    <!-- Icônes Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <title>Mon Portfolio</title>
+  </head>
+  <body>
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header>
+      <h2>&lt;BD/&gt;</h2>
+      <ul class="nav-links">
+        <li><a href="#aboutme">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li>
+          <a
+            href="#projects
+          "
+            >Projects</a
+          >
+        </li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <!-- Icône hamburger — visible uniquement sur mobile -->
+      <!-- <i class="fa-solid fa-bars" id="hamburger" onclick="toggleMenu()"></i> -->
+    </header>
+
+    <main>
+      <!-- ========== SECTION HERO ========== -->
+      <section id="home">
+        <!-- Photo + Nom -->
+        <div class="name-img">
+          <img
+            src="{{url_for('static', filename='images/moi.jpeg')}}"
+            class="img"
+          />
+          <h1 id="name">Babacar Dieng</h1>
+        </div>
+
+        <!-- Sous-titre + description courte -->
+        <div class="home-desc">
+          <h3>Développeur Web · Étudiant Ingénieur · EPF Africa</h3>
+          <p>
+            Étudiant à Dakar, je passe mes soirées à coder des projets qui
+            existent vraiment. Le reste, je l'apprends en chemin.
+          </p>
+        </div>
+
+        <!-- Boutons d'action -->
+        <div class="btn">
+          <button id="view-projects">
+            <a href="#projects">Voir les Projets</a>
+          </button>
+          <button id="cv"><a href="#">Télécharger le CV</a></button>
+        </div>
+
+        <!-- Boutons réseaux sociaux -->
+        <div class="contact-btn">
+          <button>
+            <a href="https://github.com/babacar-qwerty" target="_blank">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </button>
+          <button>
+            <a
+              href="https://www.linkedin.com/in/babacar-dieng-580031382/?skipRedirect=true"
+              target="_blank"
+            >
+              <i class="fa-brands fa-linkedin-in"></i
+            ></a>
+          </button>
+          <button><i class="fa-solid fa-envelope"></i></button>
+          <button><i class="fa-brands fa-whatsapp"></i></button>
+        </div>
+      </section>
+
+      <!-- ========== SECTION À PROPOS ========== -->
+      <section id="aboutme">
+        <h2 class="section_title">À propos de moi</h2>
+
+        <!-- Conteneur photo + texte -->
+        <div class="aboutme">
+          <img src="../static/images/moi.jpeg" class="img" />
+
+          <!-- Texte de présentation -->
+          <div class="description">
+            <h5>
+              "Étudiant en CPGE le jour, développeur autodidacte le soir."
+            </h5>
+            <p>
+              Je m'appelle <span class="special-word">Babacar Dieng</span>, j'ai
+              18 ans et je suis basé à
+              <span class="special-word">Dakar, Sénégal</span>. En parallèle de
+              mes études d'ingénierie, j'apprends à coder seul — en construisant
+              des projets qui fonctionnent vraiment.
+            </p>
+            <p>
+              J'ai construit <span class="special-word">H&N</span>, un site
+              e-commerce complet en Flask, un moteur de recherche de joueurs de
+              football, et quelques scripts de web scraping. Le développement
+              web est mon point d'entrée — mais ce qui me passionne vraiment,
+              c'est
+              <span class="special-word"
+                >comprendre comment les choses sont construites</span
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION SKILLS ========== -->
+      <section id="skills">
+        <h2 class="section_title">SKILLS</h2>
+
+        <!-- Grille 2 colonnes des compétences -->
+        <div class="skills-container">
+          <!-- Card 1 : Web -->
+          <div class="skill-card">
+            <h3>Développement Web</h3>
+            <div class="tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <!-- Card 2 : Programmation -->
+          <div class="skill-card">
+            <h3>Programmation</h3>
+            <div class="tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">C</span>
+            </div>
+          </div>
+
+          <!-- Card 3 : Outils -->
+          <div class="skill-card">
+            <h3>Outils & Frameworks</h3>
+            <div class="tags">
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">Jinja2</span>
+              <span class="skill-tag">BeautifulSoup</span>
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">VS Code</span>
+            </div>
+          </div>
+
+          <!-- Card 4 : Domaines -->
+          <div class="skill-card">
+            <h3>Domaines</h3>
+            <div class="tags">
+              <span class="skill-tag">Développement Web</span>
+              <span class="skill-tag">Bases de données</span>
+              <span class="skill-tag">Web Scraping</span>
+              <span class="skill-tag">Electronique</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SECTION PROJETS ========== -->
+      <section id="projects">
+        <h2 class="section_title">Projets</h2>
+
+        <div class="projects-container">
+          <!-- Projet 1 : H&N -->
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Healthy & Natural</h3>
+              <span class="project-status live">Live</span>
+            </div>
+            <p>
+              Site e-commerce de produits naturels et biologiques fabriqués au
+              Sénégal. Développé avec Flask et Jinja2, il intègre un formulaire
+              de contact avec envoi automatique d'email via Flask-Mail et un
+              design entièrement responsive.
+            </p>
+            <div class="tags">
+              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">Jinja2</span>
+              <span class="skill-tag">Flask-Mail</span>
+              <span class="skill-tag">PythonAnywhere</span>
+            </div>
+            <a
+              href="https://babaduchoco.pythonanywhere.com/"
+              class="project-link"
+              target="_blank"
+            >
+              <i class="fa-solid fa-globe"></i> Voir le projet
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Projet 2 : Moteur de recherche -->
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Moteur de recherche Football</h3>
+              <span class="project-status">En cours</span>
+            </div>
+            <p>
+              Application web Flask permettant de rechercher des joueurs de
+              football via une base de données SQLite, avec interface dynamique
+              en JavaScript.
+            </p>
+            <div class="tags">
+              <span class="skill-tag">Flask</span>
+              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">SQLite</span>
+            </div>
+            <a href="#" class="project-link">
+              <i class="fa-brands fa-github"></i> Voir le code
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Placeholder : projets à venir -->
+          <div class="project-card coming-soon">
+            <p>D'autres projets arrivent bientôt...</p>
+            <span>En formation, en construction.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Script JavaScript principal -->
+    <script src="{{url_for('static', filename='js/script.js')}}"></script>
+  </body>
+</html>

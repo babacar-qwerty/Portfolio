@@ -1,0 +1,567 @@
+/* Import de la police Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap");
+
+/* Défilement animé vers les ancres # au lieu d'un saut instantané */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reset global — supprime les marges, paddings et styles par défaut */
+* {
+  font-family: "Inconsolata", monospace;
+  list-style: none;
+  text-decoration: none;
+  color: aliceblue;
+  margin: 0;
+  padding: 0;
+}
+
+/* Couleur de fond générale */
+body {
+  background: #0a0e1a;
+}
+
+/* ========== HEADER ========== */
+header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  font-size: 2rem;
+}
+
+/* Logo */
+header h2 {
+  color: #22d3ee;
+}
+
+/* Liens de navigation en ligne */
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+/* ========== SECTION HERO ========== */
+#home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  gap: 25px;
+}
+
+/* Conteneur photo + nom côte à côte */
+.name-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+  width: 100%;
+}
+
+/* Nom principal et titres de section */
+#name,
+.section_title {
+  font-size: 7rem;
+  text-shadow: #67e8f9 -1px -1px 14px;
+}
+
+/* Photo de profil ronde */
+.img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Sous-titre + description centrés */
+.home-desc {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.home-desc h3 {
+  font-size: 3rem;
+  color: #22d3ee;
+}
+
+.home-desc p {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Conteneur des boutons d'action */
+.btn {
+  margin-top: 15px;
+  display: flex;
+  gap: 50px;
+}
+
+.btn button {
+  padding: 12px;
+  border-radius: 20px;
+}
+
+.btn a {
+  font-size: 2rem;
+}
+
+/* Bouton Télécharger CV — fond sombre avec bordure cyan */
+#cv {
+  background: #0a0e1a;
+  border: 3px solid #22d3ee;
+}
+
+#cv a {
+  color: #22d3ee;
+}
+
+/* Bouton Voir les Projets — fond cyan */
+#view-projects {
+  background: #22d3ee;
+  border: 3px solid #0a0e1a;
+  transition: all 0.5s ease;
+}
+#view-projects:hover {
+  box-shadow: #67e8f9 0 0 20px 0;
+}
+
+#view-projects a {
+  color: #0a0e1a;
+}
+
+/* Conteneur des boutons réseaux sociaux */
+.contact-btn {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Boutons icônes réseaux sociaux */
+.contact-btn button {
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  background: #0a0e1a;
+  border-radius: 20px;
+  border: 3px solid #22d3ee;
+  margin-top: 30px;
+  transition: all 0.5s ease;
+}
+
+/* Hover : agrandissement + glow */
+.contact-btn button:hover {
+  box-shadow: #67e8f9 0 0 20px 0;
+  width: 80px;
+  height: 80px;
+}
+
+/* Agrandissement de l'icône au hover */
+.contact-btn button:hover i {
+  font-size: 3.7rem;
+}
+
+/* Style global des icônes Font Awesome */
+i {
+  color: #22d3ee;
+  font-size: 2.3rem;
+  transition: all 0.5s ease;
+}
+
+/* ========== SECTION À PROPOS ========== */
+#aboutme {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 120px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  gap: 40px;
+}
+
+/* Citation en cyan clair */
+#aboutme h5 {
+  color: #67e8f9;
+}
+
+/* Conteneur photo + texte côte à côte */
+.aboutme {
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.06)
+  );
+  padding: 10px;
+  gap: 40px;
+}
+
+/* Photo dans la section about */
+.aboutme img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  flex-shrink: 0; /* empêche l'image de se réduire */
+}
+
+/* Bloc de texte centré */
+.description {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.7rem;
+  line-height: 1.5;
+}
+
+/* Mots mis en valeur en cyan */
+.special-word {
+  color: #22d3ee;
+  font-weight: 700;
+}
+
+/* ========== SECTION SKILLS ========== */
+#skills {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 90px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  gap: 20px;
+}
+
+/* Grille 2 colonnes égales */
+.skills-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 50px;
+  padding: 10px;
+}
+
+/* Card de compétence */
+.skill-card {
+  padding: 20px 30px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #0a0e1a;
+  border: #67e8f9 solid 5px;
+}
+
+/* Titre de la card en cyan */
+.skill-card h3 {
+  margin-bottom: 5px;
+  color: #22d3ee;
+}
+
+/* Conteneur des tags avec retour à la ligne automatique */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Tag individuel avec bordure arrondie */
+.skill-tag {
+  border: 1px solid #22d3ee;
+  border-radius: 20px;
+  padding: 5px 15px;
+  color: #22d3ee;
+}
+
+/* ========== SECTION PROJETS ========== */
+#projects {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 150px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  gap: 50px;
+}
+
+/* Liste des projets en colonne */
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Card projet avec fond semi-transparent */
+.project-card {
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.06)
+  );
+  border-radius: 20px;
+  padding: 30px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* En-tête : titre + badge statut */
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.project-header h3 {
+  font-size: 1.8rem;
+}
+
+/* Badge statut du projet (En cours) */
+.project-status {
+  border: 2px solid #22d3ee;
+  color: #22d3ee;
+  border-radius: 20px;
+  padding: 4px 15px;
+  font-size: 1rem;
+}
+
+/* Badge statut Live — fond plein cyan */
+.project-status.live {
+  background: #22d3ee;
+  color: #0a0e1a;
+}
+
+/* Description du projet en gris clair */
+.project-card p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: rgba(240, 248, 255, 0.7);
+}
+
+/* Bouton lien vers le projet */
+.project-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #22d3ee;
+  font-size: 1.2rem;
+  width: fit-content;
+  border: 2px solid #22d3ee;
+  padding: 8px 20px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+/* Hover : fond cyan, texte sombre */
+.project-link:hover {
+  background: #22d3ee;
+  color: #0a0e1a;
+}
+
+.project-link:hover i {
+  color: #0a0e1a;
+}
+
+/* Card "coming soon" — texte discret */
+.coming-soon {
+  text-align: center;
+  color: rgba(240, 248, 255, 0.4);
+  font-size: 1.3rem;
+}
+
+.coming-soon span {
+  font-size: 1rem;
+  color: rgba(240, 248, 255, 0.3);
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* --- TABLETTE (max 1024px) --- */
+@media (max-width: 1024px) {
+  header {
+    font-size: 1.6rem;
+    padding: 15px 20px;
+  }
+
+  #name,
+  .section_title {
+    font-size: 5rem;
+  }
+
+  .name-img {
+    gap: 40px;
+  }
+
+  .home-desc h3 {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .home-desc p {
+    font-size: 1.5rem;
+  }
+
+  #aboutme {
+    margin: 80px 60px;
+  }
+
+  .description {
+    font-size: 1.5rem;
+  }
+
+  #skills {
+    margin: 80px 40px;
+  }
+
+  .skills-container {
+    gap: 15px 30px;
+  }
+}
+
+/* --- MOBILE LARGE (max 768px) --- */
+@media (max-width: 768px) {
+  header {
+    font-size: 1.4rem;
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    font-size: 1.2rem;
+  }
+
+  /* Photo au dessus du nom */
+  .name-img {
+    flex-direction: column-reverse;
+    gap: 20px;
+  }
+
+  #name,
+  .section_title {
+    font-size: 4rem;
+    text-align: center;
+  }
+
+  .home-desc h3 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .home-desc p {
+    font-size: 1.4rem;
+  }
+
+  /* Boutons empilés verticalement */
+  .btn {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .btn button {
+    width: 250px;
+  }
+
+  #aboutme {
+    margin: 60px 30px;
+  }
+
+  /* Image au dessus du texte */
+  .aboutme {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .description {
+    font-size: 1.4rem;
+  }
+
+  #skills {
+    margin: 60px 20px;
+  }
+
+  /* Skills en 1 colonne */
+  .skills-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+/* --- MOBILE PETIT (max 480px) --- */
+@media (max-width: 480px) {
+  header {
+    padding: 10px 15px;
+  }
+
+  .nav-links {
+    gap: 10px;
+    font-size: 1rem;
+  }
+
+  #home {
+    padding: 20px 15px;
+  }
+
+  #name,
+  .section_title {
+    font-size: 3rem;
+  }
+
+  .img {
+    height: 150px;
+    width: 150px;
+  }
+
+  .home-desc h3 {
+    font-size: 1.4rem;
+  }
+
+  .home-desc p {
+    font-size: 1.2rem;
+  }
+
+  .btn a {
+    font-size: 1.5rem;
+  }
+
+  .contact-btn button {
+    width: 50px;
+    height: 50px;
+  }
+
+  i {
+    font-size: 1.8rem;
+  }
+
+  #aboutme {
+    margin: 40px 15px;
+  }
+
+  .description {
+    font-size: 1.2rem;
+    padding: 10px;
+  }
+
+  #skills {
+    margin: 40px 15px;
+  }
+
+  .skill-card {
+    padding: 15px 20px;
+  }
+
+  .skill-tag {
+    font-size: 0.9rem;
+    padding: 4px 10px;
+  }
+}

@@ -19,20 +19,14 @@
     <!-- ========== HEADER / NAVIGATION ========== -->
     <header>
       <h2>&lt;BD/&gt;</h2>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav">
         <li><a href="#aboutme">About</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li>
-          <a
-            href="#projects
-          "
-            >Projects</a
-          >
-        </li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#">Contact</a></li>
       </ul>
       <!-- Icône hamburger — visible uniquement sur mobile -->
-      <!-- <i class="fa-solid fa-bars" id="hamburger" onclick="toggleMenu()"></i> -->
+      <i class="fa-solid fa-bars" id="hamburger" onclick="toggleMenu()"></i>
     </header>
 
     <main>
@@ -61,7 +55,14 @@
           <button id="view-projects">
             <a href="#projects">Voir les Projets</a>
           </button>
-          <button id="cv"><a href="#">Télécharger le CV</a></button>
+          <button id="cv">
+            <a
+              href="{{url_for('static', filename='files/CV_Babacar_Dieng.pdf')}}"
+              download
+            >
+              Télécharger le CV
+            </a>
+          </button>
         </div>
 
         <!-- Boutons réseaux sociaux -->
@@ -73,13 +74,17 @@
           </button>
           <button>
             <a
-              href="https://www.linkedin.com/in/babacar-dieng-580031382/?skipRedirect=true"
+              href="https://www.linkedin.com/in/babacar-dieng-580031382/"
               target="_blank"
             >
-              <i class="fa-brands fa-linkedin-in"></i
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+          </button>
+          <button>
+            <a href="mailto:dbabacar498@gmail.com"
+              ><i class="fa-solid fa-envelope"></i
             ></a>
           </button>
-          <button><i class="fa-solid fa-envelope"></i></button>
           <button><i class="fa-brands fa-whatsapp"></i></button>
         </div>
       </section>
@@ -90,7 +95,10 @@
 
         <!-- Conteneur photo + texte -->
         <div class="aboutme">
-          <img src="../static/images/moi.jpeg" class="img" />
+          <img
+            src="{{url_for('static', filename='images/moi.jpeg')}}"
+            class="img"
+          />
 
           <!-- Texte de présentation -->
           <div class="description">
@@ -152,6 +160,7 @@
               <span class="skill-tag">Flask</span>
               <span class="skill-tag">Jinja2</span>
               <span class="skill-tag">BeautifulSoup</span>
+              <span class="skill-tag">Tailwind CSS</span>
               <span class="skill-tag">Git</span>
               <span class="skill-tag">GitHub</span>
               <span class="skill-tag">SQLite</span>
@@ -166,7 +175,6 @@
               <span class="skill-tag">Développement Web</span>
               <span class="skill-tag">Bases de données</span>
               <span class="skill-tag">Web Scraping</span>
-              <span class="skill-tag">Electronique</span>
             </div>
           </div>
         </div>
@@ -212,7 +220,7 @@
           <div class="project-card">
             <div class="project-header">
               <h3>Moteur de recherche Football</h3>
-              <span class="project-status">En cours</span>
+              <span class="project-status">Terminé</span>
             </div>
             <p>
               Application web Flask permettant de rechercher des joueurs de
@@ -220,20 +228,188 @@
               en JavaScript.
             </p>
             <div class="tags">
+              <span class="skill-tag">Python</span>
               <span class="skill-tag">Flask</span>
-              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">Jinja2</span>
               <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">HTML/CSS</span>
             </div>
-            <a href="#" class="project-link">
+            <a
+              href="https://github.com/babacar-qwerty/Moteur_de_recherche_footballers.git"
+              class="project-link"
+              target="_blank"
+            >
               <i class="fa-brands fa-github"></i> Voir le code
               <i class="fa-solid fa-arrow-up-right-from-square"></i>
             </a>
           </div>
 
-          <!-- Placeholder : projets à venir -->
-          <div class="project-card coming-soon">
-            <p>D'autres projets arrivent bientôt...</p>
-            <span>En formation, en construction.</span>
+          <!-- Projet 3 : Books Scraper -->
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Books Scraper</h3>
+              <span class="project-status">Terminé</span>
+            </div>
+            <p>
+              Script Python qui parcourt les 50 pages de books.toscrape.com et
+              enregistre les 1000 livres (titre, prix, description) dans une
+              base de données SQLite via pagination automatique.
+            </p>
+            <div class="tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">BeautifulSoup</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">Requests</span>
+            </div>
+            <a
+              href="https://github.com/babacar-qwerty/Books_scraper_Nav_imbrique_exo.git"
+              class="project-link"
+              target="_blank"
+            >
+              <i class="fa-brands fa-github"></i> Voir le code
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Projet 4 : Quotes Scraper -->
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Quotes Scraper</h3>
+              <span class="project-status">Terminé</span>
+            </div>
+            <p>
+              Script Python qui parcourt toutes les pages de quotes.toscrape.com
+              et récupère les citations et leurs auteurs via pagination
+              automatique.
+            </p>
+            <div class="tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">BeautifulSoup</span>
+              <span class="skill-tag">Requests</span>
+            </div>
+            <a
+              href="https://github.com/babacar-qwerty/quotes-scraper"
+              class="project-link"
+              target="_blank"
+            >
+              <i class="fa-brands fa-github"></i> Voir le code
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Lien vers le profil GitHub -->
+          <a
+            href="https://github.com/babacar-qwerty"
+            target="_blank"
+            class="more-projects"
+          >
+            <i class="fa-brands fa-github"></i>
+            Voir plus de projets sur GitHub
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- ========== SECTION CONTACT ========== -->
+      <section id="contact">
+        <h2 class="section_title">Contact</h2>
+
+        <div class="contact-container">
+          <!-- Texte d'introduction -->
+          <div class="contact-intro">
+            <h3>Travaillons ensemble</h3>
+            <p>
+              Tu as un projet, une opportunité de stage, ou juste envie
+              d'échanger ? N'hésite pas à me contacter.
+            </p>
+          </div>
+
+          <!-- Formulaire -->
+          <form
+            class="contact-form"
+            action="mailto:babacardiengg221@gmail.com"
+            method="POST"
+            enctype="text/plain"
+          >
+            <div class="form-row">
+              <!-- Nom -->
+              <div class="form-group">
+                <label for="nom">Nom</label>
+                <input
+                  type="text"
+                  id="nom"
+                  name="nom"
+                  placeholder="Votre nom"
+                  required
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Votre email"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- Sujet -->
+            <div class="form-group">
+              <label for="sujet">Sujet</label>
+              <input
+                type="text"
+                id="sujet"
+                name="sujet"
+                placeholder="Sujet de votre message"
+                required
+              />
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Votre message..."
+                required
+              ></textarea>
+            </div>
+
+            <!-- Bouton d'envoi -->
+            <button type="submit" class="submit-btn">
+              Envoyer le message
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <!-- Liens directs -->
+          <div class="contact-links">
+            <a href="mailto:dbabacar498@gmail.com" class="contact-link">
+              <i class="fa-solid fa-envelope"></i>
+              dbabacar498@gmail.com
+            </a>
+            <a
+              href="https://github.com/babacar-qwerty"
+              target="_blank"
+              class="contact-link"
+            >
+              <i class="fa-brands fa-github"></i>
+              github.com/babacar-qwerty
+            </a>
+            <a
+              href="https://www.linkedin.com/in/babacar-dieng-580031382/"
+              target="_blank"
+              class="contact-link"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+              linkedin.com/in/babacar-dieng
+            </a>
           </div>
         </div>
       </section>
